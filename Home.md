@@ -10,3 +10,4 @@ so when looking thru the bundle, it's easy to know what the cert is.
 * By default, sort certs on output using the CN in the subject, add option to not-sort.
 * By default, do a fast compare where we don't use fingerprints but just compare the raw PEM.
 Then add a --full-check switch (whatever) to do the fprinting
+* Output levels of silent, normal, and verbose
