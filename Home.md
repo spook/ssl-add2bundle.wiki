@@ -8,3 +8,5 @@ Can do this by doing a /g match into the array, instead of a split.
 so when looking thru the bundle, it's easy to know what the cert is.
 * Provide an option to put the whole -text output above each cert
 * By default, sort certs on output using the CN in the subject, add option to not-sort.
+* By default, do a fast compare where we don't use fingerprints but just compare the raw PEM.
+Then add a --full-check switch (whatever) to do the fprinting
